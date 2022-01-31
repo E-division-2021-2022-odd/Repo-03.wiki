@@ -12,20 +12,20 @@
 ## 5.1 JUSTIFICATIONS FOR SCORE GIVEN 
 |Design No|Objective|Score Allocated|Justification for the Score|
 |---------|---------|---------------|---------------------------|
-|1|Safety|1|It is not hand working machine like desing 4|
-||Ease of Use|0|It is similar in using the machine comparing to desing 4 |
-||Portability|0|It is similar in Portability comparing to desing 4  |
-||Use of Standard Parts|2|In this machine using of standard parts are more comparing desing 4|
-||Cost|-1|The coast of the machine will be more because of more standard parts are using in this machine|
-|2|Safety|0|It is similar in safety comparing to desing 4|
-||Ease of Use|2|It is more ease of use comparing all 3 desing|
-||Portability|0|It is similar in Portability comparing to desing 4|
-||Use of Standard Parts|-1|There is no using of standard parts comparing to desing 4 |
+|1|Safety|12|It is  hand working machine like design 4|
+||Ease of Use|4|It is similar in using the machine comparing to design 3 |
+||Portability|2|It is similar in Portability comparing to design 3  |
+||Use of Standard Parts|10|In this machine using of standard parts are more comparing design 2|
+||Cost|3|The cost of the machine will be more because of more standard parts are using in this machine|
+|2|Safety|0|It is similar in safety comparing to design 4|
+||Ease of Use|2|It is more ease of use comparing all 3 design|
+||Portability|0|It is similar in Portability comparing to design 4|
+||Use of Standard Parts|-1|There is no using of standard parts comparing to design 4 |
 ||Cost|1|the cost will be less because of not using the standard parts in the machine|
-|3|Safety|1|It is not hand working machine like desing 4|
-||Ease of Use|0|It is similar in using the machine comparing to desing 4|
-||Portability|0|It is similar in Portability comparing to desing 4|
-||Use of Standard Parts|1|In this machine using of standard parts are more comparing desing 4|
+|3|Safety|1|It is not hand working machine like design 4|
+||Ease of Use|0|It is similar in using the machine comparing to design 4|
+||Portability|0|It is similar in Portability comparing to design 4|
+||Use of Standard Parts|1|In this machine using of standard parts are more comparing design 4|
 ||Cost|-1|The coast of the machine will be more because of more standard parts are using in this machine|
 |4|Safety|-|-|
 ||Ease of Use|-|-|
