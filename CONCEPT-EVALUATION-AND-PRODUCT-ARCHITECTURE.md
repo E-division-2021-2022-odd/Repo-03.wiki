@@ -33,4 +33,5 @@
 ||Use of Standard Parts|-|-|
 ||Cost|-|-|
 
+## 5.2 SELECTED DESIGN
 ![](https://user-images.githubusercontent.com/97395685/151666821-25551edf-3763-4828-b6fd-c96c11837c40.png)
