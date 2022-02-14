@@ -35,3 +35,36 @@
 
 ## 5.2 SELECTED DESIGN
 ![](https://user-images.githubusercontent.com/97395685/151666821-25551edf-3763-4828-b6fd-c96c11837c40.png)
+## 5.3 FUNCTION CLUSTERING
+
+## 5.4 INTERACTION BETWEEN SUBSYSTEMS
+
+->Subsystems Identified:-
+
+1.Handling Unit
+
+2.Counting Unit
+
+3.Indication Unit
+ 
+ 
+ |Srl.No|  HANDLING UNIT|  COUNTING UNIT| INDICATION UNIT|
+ |------|---------------|---------------|----------------|
+ |   1. |    Material Interaction   |     YES       |      NO        |
+ |   2. |     Data Interaction   |      NO       |      YES      |
+ |   3. |    Spatial Interaction|        YES    |          YES   |
+
+ |Srl.No|  COUNTING UNIT  |  HANDLING UNIT  |  INDICATION UNIT  |
+ |------|-----------------|-----------------|-------------------|
+ |  1.  |  Material Interaction  |   YES    |       YES         |
+ |  2.  |  Data Interaction      |    YES   |       NO    |
+ |  3.  |  Spatial Interaction   |    NO    |      NO    |
+
+ |Srl.No|  INDICATION UNIT  |  HANDLING UNIT  |    COUNTING UNIT  |
+ |------|-------------------|-----------------|-------------------|
+ |  1.  |  Material Interaction |    NO       |    YES            |
+ |  2.  |  Data Interaction     |    YES      |     NO            |
+ |  3.  |  Spatial Interaction  |     NO      |     YES           |
+
+
+          
