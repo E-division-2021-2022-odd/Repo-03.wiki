@@ -36,6 +36,7 @@
 ## 5.2 SELECTED DESIGN
 ![](https://user-images.githubusercontent.com/97395685/151666821-25551edf-3763-4828-b6fd-c96c11837c40.png)
 ## 5.3 FUNCTION CLUSTERING
+![IMG_20220223_190508](https://user-images.githubusercontent.com/98316117/155337607-8dc461c1-7c25-4b00-88e5-2b763036e4d0.png)
 
 ## 5.4 INTERACTION BETWEEN SUBSYSTEMS
 
